@@ -20,7 +20,7 @@ const jvm = defineNoteConfig({
 const spring = defineNoteConfig({
   dir: "java/spring",
   link: "/java/spring",
-  sidebar: ["", "ioc/", "aop/"],
+  sidebar: ["", "ioc/", "aop/", "mvc/"],
 });
 
 

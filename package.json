@@ -32,6 +32,7 @@
     "vuepress-theme-plume": "1.0.0-rc.145"
   },
   "dependencies": {
-    "lucide-vue-next": "^0.507.0"
+    "lucide-vue-next": "^0.507.0",
+    "mermaid": "^11.16.1"
   }
 }
